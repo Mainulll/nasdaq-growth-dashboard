@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:27:04.207557+00:00",
+  "generated_at": "2026-12-01T10:06:12.382167+00:00",
   "regime": {
     "name": "Risk-off",
     "cash_target": 0.25,
@@ -7,11 +7,11 @@
     "reasons": [
       "QQQ is below its 200-day average",
       "50-day trend is above 200-day trend",
-      "Annualised 20-day volatility is 49.0%"
+      "Annualised 20-day volatility is 47.9%"
     ]
   },
-  "audusd": 0.6650704741477966,
-  "fx_status": "AUD/USD 0.6651 live",
+  "audusd": 0.6652917265892029,
+  "fx_status": "AUD/USD 0.6653 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -63,7 +63,7 @@
     },
     {
       "ticker": "META",
-      "score": 84.0,
+      "score": 88.0,
       "action": "Add",
       "warnings": []
     },
@@ -221,7 +221,7 @@
       "ticker": "META",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 84.0,
+      "critic_score": 88.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
