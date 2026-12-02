@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:58:03.621371+00:00",
+  "generated_at": "2026-12-02T17:15:27.866080+00:00",
   "regime": {
     "name": "Risk-off",
     "cash_target": 0.25,
@@ -10,8 +10,8 @@
       "Annualised 20-day volatility is 48.2%"
     ]
   },
-  "audusd": 0.663746178150177,
-  "fx_status": "AUD/USD 0.6637 live",
+  "audusd": 0.6640546917915344,
+  "fx_status": "AUD/USD 0.6641 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
