@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:07:12.794921+00:00",
+  "generated_at": "2026-12-04T10:45:37.976565+00:00",
   "regime": {
     "name": "Risk-off",
     "cash_target": 0.25,
@@ -10,8 +10,8 @@
       "Annualised 20-day volatility is 48.1%"
     ]
   },
-  "audusd": 0.6626466512680054,
-  "fx_status": "AUD/USD 0.6626 live",
+  "audusd": 0.6560388207435608,
+  "fx_status": "AUD/USD 0.6560 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -23,7 +23,7 @@
     },
     {
       "ticker": "IWO",
-      "score": 80.0,
+      "score": 76.25,
       "action": "Add",
       "warnings": []
     },
@@ -37,7 +37,7 @@
     },
     {
       "ticker": "ORCL",
-      "score": 69.0,
+      "score": 67.0,
       "action": "Hold / add selectively",
       "warnings": [
         "Free cash flow is negative",
@@ -181,7 +181,7 @@
       "ticker": "IWO",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 80.0,
+      "critic_score": 76.25,
       "current_weight": 0.0,
       "max_weight": 0.1
     },
@@ -197,7 +197,7 @@
       "ticker": "ORCL",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 69.0,
+      "critic_score": 67.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
