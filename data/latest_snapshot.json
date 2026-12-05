@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:45:37.976565+00:00",
+  "generated_at": "2026-12-05T02:59:50.412141+00:00",
   "regime": {
     "name": "Risk-off",
     "cash_target": 0.25,
@@ -7,11 +7,11 @@
     "reasons": [
       "QQQ is below its 200-day average",
       "50-day trend is above 200-day trend",
-      "Annualised 20-day volatility is 48.1%"
+      "Annualised 20-day volatility is 43.0%"
     ]
   },
-  "audusd": 0.6560388207435608,
-  "fx_status": "AUD/USD 0.6560 live",
+  "audusd": 0.6585879921913147,
+  "fx_status": "AUD/USD 0.6586 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -23,13 +23,13 @@
     },
     {
       "ticker": "IWO",
-      "score": 76.25,
+      "score": 80.0,
       "action": "Add",
       "warnings": []
     },
     {
       "ticker": "NVDA",
-      "score": 94.0,
+      "score": 93.0,
       "action": "Add",
       "warnings": [
         "Very high beta"
@@ -112,7 +112,7 @@
     },
     {
       "ticker": "RKLB",
-      "score": 29.0,
+      "score": 28.0,
       "action": "Reduce / avoid",
       "warnings": [
         "Operating margin is negative",
@@ -154,7 +154,7 @@
     {
       "ticker": "QQQM",
       "name": "Invesco NASDAQ 100 ETF",
-      "allocation_aud": 564.72,
+      "allocation_aud": 568.31,
       "reason": "Underweight by 15.0%; critic score 88",
       "risk_class": "core",
       "agent_score": 88.0
@@ -162,10 +162,10 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "allocation_aud": 335.28,
-      "reason": "Underweight by 8.0%; critic score 94",
+      "allocation_aud": 331.69,
+      "reason": "Underweight by 8.0%; critic score 93",
       "risk_class": "aggressive",
-      "agent_score": 94.0
+      "agent_score": 93.0
     }
   ],
   "sell_review": [
@@ -181,7 +181,7 @@
       "ticker": "IWO",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 76.25,
+      "critic_score": 80.0,
       "current_weight": 0.0,
       "max_weight": 0.1
     },
@@ -189,7 +189,7 @@
       "ticker": "NVDA",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 94.0,
+      "critic_score": 93.0,
       "current_weight": 0.0,
       "max_weight": 0.1
     },
@@ -277,7 +277,7 @@
       "ticker": "RKLB",
       "action": "REVIEW / REDUCE",
       "sell_reason": "Critic score below 35",
-      "critic_score": 29.0,
+      "critic_score": 28.0,
       "current_weight": 0.0,
       "max_weight": 0.05
     },
