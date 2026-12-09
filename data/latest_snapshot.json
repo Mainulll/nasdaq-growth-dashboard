@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:13:26.520864+00:00",
+  "generated_at": "2026-12-09T06:00:39.004631+00:00",
   "regime": {
     "name": "Risk-off",
     "cash_target": 0.25,
@@ -7,11 +7,11 @@
     "reasons": [
       "QQQ is below its 200-day average",
       "50-day trend is above 200-day trend",
-      "Annualised 20-day volatility is 43.1%"
+      "Annualised 20-day volatility is 41.2%"
     ]
   },
-  "audusd": 0.6580678820610046,
-  "fx_status": "AUD/USD 0.6581 live",
+  "audusd": 0.6588917374610901,
+  "fx_status": "AUD/USD 0.6589 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -23,7 +23,7 @@
     },
     {
       "ticker": "IWO",
-      "score": 80.0,
+      "score": 76.25,
       "action": "Add",
       "warnings": []
     },
@@ -90,7 +90,7 @@
     },
     {
       "ticker": "DDOG",
-      "score": 81.0,
+      "score": 83.0,
       "action": "Add",
       "warnings": []
     },
@@ -112,7 +112,7 @@
     },
     {
       "ticker": "RKLB",
-      "score": 27.0,
+      "score": 28.0,
       "action": "Reduce / avoid",
       "warnings": [
         "Operating margin is negative",
@@ -181,7 +181,7 @@
       "ticker": "IWO",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 80.0,
+      "critic_score": 76.25,
       "current_weight": 0.0,
       "max_weight": 0.1
     },
@@ -253,7 +253,7 @@
       "ticker": "DDOG",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 81.0,
+      "critic_score": 83.0,
       "current_weight": 0.0,
       "max_weight": 0.06
     },
@@ -277,7 +277,7 @@
       "ticker": "RKLB",
       "action": "REVIEW / REDUCE",
       "sell_reason": "Critic score below 35",
-      "critic_score": 27.0,
+      "critic_score": 28.0,
       "current_weight": 0.0,
       "max_weight": 0.05
     },
