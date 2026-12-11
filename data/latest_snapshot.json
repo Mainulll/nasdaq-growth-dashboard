@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:54:02.375536+00:00",
+  "generated_at": "2026-12-11T11:03:59.109836+00:00",
   "regime": {
     "name": "Risk-off",
     "cash_target": 0.25,
@@ -7,11 +7,11 @@
     "reasons": [
       "QQQ is below its 200-day average",
       "50-day trend is above 200-day trend",
-      "Annualised 20-day volatility is 41.2%"
+      "Annualised 20-day volatility is 41.6%"
     ]
   },
-  "audusd": 0.6582845449447632,
-  "fx_status": "AUD/USD 0.6583 live",
+  "audusd": 0.6538939476013184,
+  "fx_status": "AUD/USD 0.6539 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -23,8 +23,8 @@
     },
     {
       "ticker": "IWO",
-      "score": 72.25,
-      "action": "Hold / add selectively",
+      "score": 76.25,
+      "action": "Add",
       "warnings": []
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "ticker": "AVGO",
-      "score": 88.0,
+      "score": 94.0,
       "action": "Add",
       "warnings": []
     },
@@ -90,7 +90,7 @@
     },
     {
       "ticker": "DDOG",
-      "score": 83.0,
+      "score": 81.0,
       "action": "Add",
       "warnings": []
     },
@@ -181,7 +181,7 @@
       "ticker": "IWO",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 72.25,
+      "critic_score": 76.25,
       "current_weight": 0.0,
       "max_weight": 0.1
     },
@@ -229,7 +229,7 @@
       "ticker": "AVGO",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 88.0,
+      "critic_score": 94.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -253,7 +253,7 @@
       "ticker": "DDOG",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 83.0,
+      "critic_score": 81.0,
       "current_weight": 0.0,
       "max_weight": 0.06
     },
