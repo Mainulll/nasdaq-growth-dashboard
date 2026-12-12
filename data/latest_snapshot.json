@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:03:59.109836+00:00",
+  "generated_at": "2026-12-12T11:22:47.468533+00:00",
   "regime": {
     "name": "Risk-off",
     "cash_target": 0.25,
@@ -7,11 +7,11 @@
     "reasons": [
       "QQQ is below its 200-day average",
       "50-day trend is above 200-day trend",
-      "Annualised 20-day volatility is 41.6%"
+      "Annualised 20-day volatility is 42.0%"
     ]
   },
-  "audusd": 0.6538939476013184,
-  "fx_status": "AUD/USD 0.6539 live",
+  "audusd": 0.6526136994361877,
+  "fx_status": "AUD/USD 0.6526 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -23,8 +23,8 @@
     },
     {
       "ticker": "IWO",
-      "score": 76.25,
-      "action": "Add",
+      "score": 72.25,
+      "action": "Hold / add selectively",
       "warnings": []
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "ticker": "META",
-      "score": 86.0,
+      "score": 89.0,
       "action": "Add",
       "warnings": []
     },
@@ -112,7 +112,7 @@
     },
     {
       "ticker": "RKLB",
-      "score": 27.0,
+      "score": 25.0,
       "action": "Reduce / avoid",
       "warnings": [
         "Operating margin is negative",
@@ -181,7 +181,7 @@
       "ticker": "IWO",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 76.25,
+      "critic_score": 72.25,
       "current_weight": 0.0,
       "max_weight": 0.1
     },
@@ -221,7 +221,7 @@
       "ticker": "META",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 86.0,
+      "critic_score": 89.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -277,7 +277,7 @@
       "ticker": "RKLB",
       "action": "REVIEW / REDUCE",
       "sell_reason": "Critic score below 35",
-      "critic_score": 27.0,
+      "critic_score": 25.0,
       "current_weight": 0.0,
       "max_weight": 0.05
     },
