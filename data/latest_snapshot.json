@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T11:22:47.468533+00:00",
+  "generated_at": "2026-12-15T15:35:47.485605+00:00",
   "regime": {
-    "name": "Risk-off",
-    "cash_target": 0.25,
-    "invested_fraction": 0.45,
+    "name": "Defensive",
+    "cash_target": 0.4,
+    "invested_fraction": 0.25,
     "reasons": [
       "QQQ is below its 200-day average",
-      "50-day trend is above 200-day trend",
-      "Annualised 20-day volatility is 42.0%"
+      "50-day trend is below 200-day trend",
+      "Annualised 20-day volatility is 41.1%"
     ]
   },
-  "audusd": 0.6526136994361877,
-  "fx_status": "AUD/USD 0.6526 live",
+  "audusd": 0.6439149975776672,
+  "fx_status": "AUD/USD 0.6439 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -29,7 +29,7 @@
     },
     {
       "ticker": "NVDA",
-      "score": 93.0,
+      "score": 91.0,
       "action": "Add",
       "warnings": [
         "Very high beta"
@@ -37,11 +37,12 @@
     },
     {
       "ticker": "ORCL",
-      "score": 67.0,
-      "action": "Hold / add selectively",
+      "score": 49.0,
+      "action": "Hold / monitor",
       "warnings": [
         "Free cash flow is negative",
-        "High debt-to-equity"
+        "High debt-to-equity",
+        "Current ratio below 1"
       ]
     },
     {
@@ -63,7 +64,7 @@
     },
     {
       "ticker": "META",
-      "score": 89.0,
+      "score": 88.0,
       "action": "Add",
       "warnings": []
     },
@@ -75,7 +76,7 @@
     },
     {
       "ticker": "ANET",
-      "score": 94.0,
+      "score": 93.0,
       "action": "Add",
       "warnings": []
     },
@@ -90,7 +91,7 @@
     },
     {
       "ticker": "DDOG",
-      "score": 81.0,
+      "score": 82.0,
       "action": "Add",
       "warnings": []
     },
@@ -104,7 +105,7 @@
     },
     {
       "ticker": "NU",
-      "score": 58.0,
+      "score": 56.0,
       "action": "Hold / monitor",
       "warnings": [
         "Speculative sleeve: execution and financing risk dominate"
@@ -146,26 +147,18 @@
     {
       "ticker": "CASH",
       "name": "Cash reserve",
-      "allocation_aud": 1100.0,
-      "reason": "Risk-off cash throttle",
+      "allocation_aud": 1500.0,
+      "reason": "Defensive cash throttle",
       "risk_class": "cash",
       "agent_score": null
     },
     {
       "ticker": "QQQM",
       "name": "Invesco NASDAQ 100 ETF",
-      "allocation_aud": 568.31,
+      "allocation_aud": 500.0,
       "reason": "Underweight by 15.0%; critic score 88",
       "risk_class": "core",
       "agent_score": 88.0
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "allocation_aud": 331.69,
-      "reason": "Underweight by 8.0%; critic score 93",
-      "risk_class": "aggressive",
-      "agent_score": 93.0
     }
   ],
   "sell_review": [
@@ -189,7 +182,7 @@
       "ticker": "NVDA",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 93.0,
+      "critic_score": 91.0,
       "current_weight": 0.0,
       "max_weight": 0.1
     },
@@ -197,7 +190,7 @@
       "ticker": "ORCL",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 67.0,
+      "critic_score": 49.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -221,7 +214,7 @@
       "ticker": "META",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 89.0,
+      "critic_score": 88.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -237,7 +230,7 @@
       "ticker": "ANET",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 94.0,
+      "critic_score": 93.0,
       "current_weight": 0.0,
       "max_weight": 0.07
     },
@@ -253,7 +246,7 @@
       "ticker": "DDOG",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 81.0,
+      "critic_score": 82.0,
       "current_weight": 0.0,
       "max_weight": 0.06
     },
@@ -269,7 +262,7 @@
       "ticker": "NU",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 58.0,
+      "critic_score": 56.0,
       "current_weight": 0.0,
       "max_weight": 0.06
     },
