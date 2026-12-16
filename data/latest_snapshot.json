@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-15T15:35:47.485605+00:00",
+  "generated_at": "2026-12-16T09:34:50.320601+00:00",
   "regime": {
-    "name": "Defensive",
-    "cash_target": 0.4,
-    "invested_fraction": 0.25,
+    "name": "Risk-off",
+    "cash_target": 0.25,
+    "invested_fraction": 0.45,
     "reasons": [
       "QQQ is below its 200-day average",
-      "50-day trend is below 200-day trend",
-      "Annualised 20-day volatility is 41.1%"
+      "50-day trend is above 200-day trend",
+      "Annualised 20-day volatility is 42.0%"
     ]
   },
-  "audusd": 0.6439149975776672,
-  "fx_status": "AUD/USD 0.6439 live",
+  "audusd": 0.6404919028282166,
+  "fx_status": "AUD/USD 0.6405 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -23,7 +23,7 @@
     },
     {
       "ticker": "IWO",
-      "score": 72.25,
+      "score": 70.25,
       "action": "Hold / add selectively",
       "warnings": []
     },
@@ -37,7 +37,7 @@
     },
     {
       "ticker": "ORCL",
-      "score": 49.0,
+      "score": 50.0,
       "action": "Hold / monitor",
       "warnings": [
         "Free cash flow is negative",
@@ -105,7 +105,7 @@
     },
     {
       "ticker": "NU",
-      "score": 56.0,
+      "score": 58.0,
       "action": "Hold / monitor",
       "warnings": [
         "Speculative sleeve: execution and financing risk dominate"
@@ -147,18 +147,26 @@
     {
       "ticker": "CASH",
       "name": "Cash reserve",
-      "allocation_aud": 1500.0,
-      "reason": "Defensive cash throttle",
+      "allocation_aud": 1100.0,
+      "reason": "Risk-off cash throttle",
       "risk_class": "cash",
       "agent_score": null
     },
     {
       "ticker": "QQQM",
       "name": "Invesco NASDAQ 100 ETF",
-      "allocation_aud": 500.0,
+      "allocation_aud": 575.62,
       "reason": "Underweight by 15.0%; critic score 88",
       "risk_class": "core",
       "agent_score": 88.0
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "allocation_aud": 324.38,
+      "reason": "Underweight by 8.0%; critic score 91",
+      "risk_class": "aggressive",
+      "agent_score": 91.0
     }
   ],
   "sell_review": [
@@ -174,7 +182,7 @@
       "ticker": "IWO",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 72.25,
+      "critic_score": 70.25,
       "current_weight": 0.0,
       "max_weight": 0.1
     },
@@ -190,7 +198,7 @@
       "ticker": "ORCL",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 49.0,
+      "critic_score": 50.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -262,7 +270,7 @@
       "ticker": "NU",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 56.0,
+      "critic_score": 58.0,
       "current_weight": 0.0,
       "max_weight": 0.06
     },
