@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:53:00.181034+00:00",
+  "generated_at": "2026-12-18T00:54:55.805346+00:00",
   "regime": {
     "name": "Defensive",
     "cash_target": 0.4,
@@ -7,11 +7,11 @@
     "reasons": [
       "QQQ is below its 200-day average",
       "50-day trend is below 200-day trend",
-      "Annualised 20-day volatility is 41.2%"
+      "Annualised 20-day volatility is 44.9%"
     ]
   },
-  "audusd": 0.640656054019928,
-  "fx_status": "AUD/USD 0.6407 live",
+  "audusd": 0.6454111337661743,
+  "fx_status": "AUD/USD 0.6454 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -47,7 +47,7 @@
     },
     {
       "ticker": "AMZN",
-      "score": 53.0,
+      "score": 54.0,
       "action": "Hold / monitor",
       "warnings": [
         "Free cash flow is negative",
@@ -64,19 +64,19 @@
     },
     {
       "ticker": "META",
-      "score": 88.0,
+      "score": 89.0,
       "action": "Add",
       "warnings": []
     },
     {
       "ticker": "AVGO",
-      "score": 94.0,
+      "score": 96.0,
       "action": "Add",
       "warnings": []
     },
     {
       "ticker": "ANET",
-      "score": 93.0,
+      "score": 94.0,
       "action": "Add",
       "warnings": []
     },
@@ -91,9 +91,11 @@
     },
     {
       "ticker": "DDOG",
-      "score": 83.0,
+      "score": 81.0,
       "action": "Add",
-      "warnings": []
+      "warnings": [
+        "Forward P/E embeds high expectations"
+      ]
     },
     {
       "ticker": "MELI",
@@ -113,7 +115,7 @@
     },
     {
       "ticker": "RKLB",
-      "score": 25.0,
+      "score": 27.0,
       "action": "Reduce / avoid",
       "warnings": [
         "Operating margin is negative",
@@ -138,7 +140,7 @@
     },
     {
       "ticker": "VRTX",
-      "score": 69.0,
+      "score": 70.0,
       "action": "Hold / add selectively",
       "warnings": []
     }
@@ -198,7 +200,7 @@
       "ticker": "AMZN",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 53.0,
+      "critic_score": 54.0,
       "current_weight": 0.0,
       "max_weight": 0.09
     },
@@ -214,7 +216,7 @@
       "ticker": "META",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 88.0,
+      "critic_score": 89.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -222,7 +224,7 @@
       "ticker": "AVGO",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 94.0,
+      "critic_score": 96.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -230,7 +232,7 @@
       "ticker": "ANET",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 93.0,
+      "critic_score": 94.0,
       "current_weight": 0.0,
       "max_weight": 0.07
     },
@@ -246,7 +248,7 @@
       "ticker": "DDOG",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 83.0,
+      "critic_score": 81.0,
       "current_weight": 0.0,
       "max_weight": 0.06
     },
@@ -270,7 +272,7 @@
       "ticker": "RKLB",
       "action": "REVIEW / REDUCE",
       "sell_reason": "Critic score below 35",
-      "critic_score": 25.0,
+      "critic_score": 27.0,
       "current_weight": 0.0,
       "max_weight": 0.05
     },
@@ -286,7 +288,7 @@
       "ticker": "VRTX",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 69.0,
+      "critic_score": 70.0,
       "current_weight": 0.0,
       "max_weight": 0.07
     },
