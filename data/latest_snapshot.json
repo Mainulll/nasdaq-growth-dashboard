@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:49:37.923763+00:00",
+  "generated_at": "2026-12-23T01:36:25.220942+00:00",
   "regime": {
     "name": "Defensive",
     "cash_target": 0.4,
@@ -10,8 +10,8 @@
       "Annualised 20-day volatility is 38.3%"
     ]
   },
-  "audusd": 0.6486766934394836,
-  "fx_status": "AUD/USD 0.6487 live",
+  "audusd": 0.6504487991333008,
+  "fx_status": "AUD/USD 0.6504 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
