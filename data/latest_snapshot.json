@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-12-23T01:36:25.220942+00:00",
+  "generated_at": "2026-12-24T01:43:28.935348+00:00",
   "regime": {
     "name": "Defensive",
     "cash_target": 0.4,
     "invested_fraction": 0.25,
     "reasons": [
       "QQQ is below its 200-day average",
-      "50-day trend is below 200-day trend",
-      "Annualised 20-day volatility is 38.3%"
+      "50-day trend is below 200-day trend"
     ]
   },
-  "audusd": 0.6504487991333008,
-  "fx_status": "AUD/USD 0.6504 live",
+  "audusd": 0.6509992480278015,
+  "fx_status": "AUD/USD 0.6510 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -29,7 +28,7 @@
     },
     {
       "ticker": "NVDA",
-      "score": 92.0,
+      "score": 91.0,
       "action": "Add",
       "warnings": [
         "Very high beta"
@@ -64,7 +63,7 @@
     },
     {
       "ticker": "META",
-      "score": 89.0,
+      "score": 90.0,
       "action": "Add",
       "warnings": []
     },
@@ -107,7 +106,7 @@
     },
     {
       "ticker": "NU",
-      "score": 58.0,
+      "score": 59.0,
       "action": "Hold / monitor",
       "warnings": [
         "Speculative sleeve: execution and financing risk dominate"
@@ -115,7 +114,7 @@
     },
     {
       "ticker": "RKLB",
-      "score": 27.0,
+      "score": 24.0,
       "action": "Reduce / avoid",
       "warnings": [
         "Operating margin is negative",
@@ -140,7 +139,7 @@
     },
     {
       "ticker": "VRTX",
-      "score": 69.0,
+      "score": 68.0,
       "action": "Hold / add selectively",
       "warnings": []
     }
@@ -184,7 +183,7 @@
       "ticker": "NVDA",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 92.0,
+      "critic_score": 91.0,
       "current_weight": 0.0,
       "max_weight": 0.1
     },
@@ -216,7 +215,7 @@
       "ticker": "META",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 89.0,
+      "critic_score": 90.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -264,7 +263,7 @@
       "ticker": "NU",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 58.0,
+      "critic_score": 59.0,
       "current_weight": 0.0,
       "max_weight": 0.06
     },
@@ -272,7 +271,7 @@
       "ticker": "RKLB",
       "action": "REVIEW / REDUCE",
       "sell_reason": "Critic score below 35",
-      "critic_score": 27.0,
+      "critic_score": 24.0,
       "current_weight": 0.0,
       "max_weight": 0.05
     },
@@ -288,7 +287,7 @@
       "ticker": "VRTX",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 69.0,
+      "critic_score": 68.0,
       "current_weight": 0.0,
       "max_weight": 0.07
     },
