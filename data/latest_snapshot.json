@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:54:59.479792+00:00",
+  "generated_at": "2026-12-30T02:04:55.106758+00:00",
   "regime": {
     "name": "Defensive",
     "cash_target": 0.4,
@@ -9,8 +9,8 @@
       "50-day trend is below 200-day trend"
     ]
   },
-  "audusd": 0.6509145498275757,
-  "fx_status": "AUD/USD 0.6509 live",
+  "audusd": 0.650321900844574,
+  "fx_status": "AUD/USD 0.6503 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -46,7 +46,7 @@
     },
     {
       "ticker": "AMZN",
-      "score": 45.0,
+      "score": 52.0,
       "action": "Hold / monitor",
       "warnings": [
         "Free cash flow is negative",
@@ -63,7 +63,7 @@
     },
     {
       "ticker": "META",
-      "score": 82.0,
+      "score": 89.0,
       "action": "Add",
       "warnings": []
     },
@@ -199,7 +199,7 @@
       "ticker": "AMZN",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 45.0,
+      "critic_score": 52.0,
       "current_weight": 0.0,
       "max_weight": 0.09
     },
@@ -215,7 +215,7 @@
       "ticker": "META",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 82.0,
+      "critic_score": 89.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
