@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:04:55.106758+00:00",
+  "generated_at": "2026-12-31T01:51:40.783984+00:00",
   "regime": {
     "name": "Defensive",
     "cash_target": 0.4,
@@ -9,8 +9,8 @@
       "50-day trend is below 200-day trend"
     ]
   },
-  "audusd": 0.650321900844574,
-  "fx_status": "AUD/USD 0.6503 live",
+  "audusd": 0.6477103233337402,
+  "fx_status": "AUD/USD 0.6477 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
   "scores": [
@@ -36,7 +36,7 @@
     },
     {
       "ticker": "ORCL",
-      "score": 51.0,
+      "score": 50.0,
       "action": "Hold / monitor",
       "warnings": [
         "Free cash flow is negative",
@@ -46,7 +46,7 @@
     },
     {
       "ticker": "AMZN",
-      "score": 52.0,
+      "score": 54.0,
       "action": "Hold / monitor",
       "warnings": [
         "Free cash flow is negative",
@@ -69,7 +69,7 @@
     },
     {
       "ticker": "AVGO",
-      "score": 99.0,
+      "score": 98.0,
       "action": "Add",
       "warnings": []
     },
@@ -106,7 +106,7 @@
     },
     {
       "ticker": "NU",
-      "score": 58.0,
+      "score": 56.0,
       "action": "Hold / monitor",
       "warnings": [
         "Speculative sleeve: execution and financing risk dominate"
@@ -191,7 +191,7 @@
       "ticker": "ORCL",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 51.0,
+      "critic_score": 50.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -199,7 +199,7 @@
       "ticker": "AMZN",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 52.0,
+      "critic_score": 54.0,
       "current_weight": 0.0,
       "max_weight": 0.09
     },
@@ -223,7 +223,7 @@
       "ticker": "AVGO",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 99.0,
+      "critic_score": 98.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -263,7 +263,7 @@
       "ticker": "NU",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 58.0,
+      "critic_score": 56.0,
       "current_weight": 0.0,
       "max_weight": 0.06
     },
