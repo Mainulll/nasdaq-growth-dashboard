@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:00:08.175062+00:00",
+  "generated_at": "2027-01-02T02:08:23.037198+00:00",
   "regime": {
     "name": "Defensive",
     "cash_target": 0.4,
@@ -9,7 +9,7 @@
       "50-day trend is below 200-day trend"
     ]
   },
-  "audusd": 0.647794246673584,
+  "audusd": 0.6477522850036621,
   "fx_status": "AUD/USD 0.6478 live",
   "data_status": "Suitable for research; quotes may be delayed or adjusted",
   "live_status": "No FINNHUB_API_KEY configured",
@@ -36,7 +36,7 @@
     },
     {
       "ticker": "ORCL",
-      "score": 51.0,
+      "score": 50.0,
       "action": "Hold / monitor",
       "warnings": [
         "Free cash flow is negative",
@@ -139,7 +139,7 @@
     },
     {
       "ticker": "VRTX",
-      "score": 68.0,
+      "score": 66.0,
       "action": "Hold / add selectively",
       "warnings": []
     }
@@ -191,7 +191,7 @@
       "ticker": "ORCL",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 51.0,
+      "critic_score": 50.0,
       "current_weight": 0.0,
       "max_weight": 0.08
     },
@@ -287,7 +287,7 @@
       "ticker": "VRTX",
       "action": "HOLD",
       "sell_reason": "No thesis-break signal",
-      "critic_score": 68.0,
+      "critic_score": 66.0,
       "current_weight": 0.0,
       "max_weight": 0.07
     },
